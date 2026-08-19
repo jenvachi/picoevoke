@@ -13,3 +13,5 @@ alwaysApply: true
   - `📝` for documentation
   - `♻️` for refactoring
 - Keep commit titles concise and in English.
+- Always include a commit body. A brief summary of what changed and why is sufficient.
+- Separate the title and body with a blank line.
