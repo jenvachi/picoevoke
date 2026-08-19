@@ -6,7 +6,6 @@ alwaysApply: true
 # Commit Conventions
 
 - Respond in Japanese unless the user asks otherwise.
-- Do not add `Co-authored-by: Cursor <cursoragent@cursor.com>` to commit messages.
 - Prefix git commit titles with one icon and a space.
 - Use only these commit title prefixes:
   - `✨` for new features
