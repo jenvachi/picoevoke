@@ -1,0 +1,10 @@
+.git/
+target/
+node_modules/
+dist/
+build/
+.idea/
+.vscode/
+*.log
+.env
+.env.*
